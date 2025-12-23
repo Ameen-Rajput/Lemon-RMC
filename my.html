@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>RMC — Premium Lemon Drinks</title>
+  <link rel="stylesheet" href="ab.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="mainHeader">
+    <div class="headerContainer">
+      <a href="#home" class="logoArea" aria-label="RMC Home">
+        <img src="./images/logo.jpg" alt="RMC Logo"/>
+        <h2>RMC</h2>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="navLinks" id="desktopNav">
+        <a href="#home" class="link">Home</a>
+        <a href="#shop" class="link">Shop</a>
+        <a href="#chooseUs" class="link">Why Choose Us</a>
+        <a href="#testimonials" class="link">Testimonials</a>
+        <a href="#faq" class="link">FAQ</a>
+        <a href="#contact" class="link">Contact</a>
+        <a href="tel:+923001234567" class="callBtn"><span>Call Now</span></a>
+      </nav>
+
+      <!-- Mobile menu toggle -->
+      <button class="menuToggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <nav class="mobileNav" id="mobileNav">
+      <a href="#home" class="link">Home</a>
+      <a href="#shop" class="link">Shop</a>
+      <a href="#chooseUs" class="link">Why Choose Us</a>
+      <a href="#testimonials" class="link">Testimonials</a>
+      <a href="#faq" class="link">FAQ</a>
+      <a href="#contact" class="link">Contact</a>
+      <a href="tel:+923001234567" class="callBtn"><span>Call Now</span></a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="homebanner">
+    <div class="leftSide">
+      <h2>Taste <span>the Zest of Life</span> with Lemon’s Premium Drinks.</h2>
+      <p>Refresh yourself with our rich, zesty flavors made from real lemons — energizing every moment with purity and power.</p>
+      <a href="#shop" class="ctaBtn">🛒 Shop Now</a>
+    </div>
+    <div class="rightSide">
+      <img src="./images/lemon-banner.jpg" alt="Lemon Drink Bottle"/>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="statsSection" id="stats">
+    <div class="statBox">
+      <h2 class="count" data-target="250000">10,000+</h2>
+      <p>Happy Customers</p>
+    </div>
+    <div class="statBox">
+      <h2 class="count" data-target="120">200+</h2>
+      <p>Stores Nationwide</p>
+    </div>
+    <div class="statBox">
+      <h2 class="count" data-target="99">20,000+</h2>
+      <p>Customer Satisfaction (%)</p>
+    </div>
+    <div class="statBox">
+      <h2 class="count" data-target="10">10</h2>
+      <p>Years of Excellence</p>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop" class="shopSection">
+    <div class="sectionHeader">
+      <h2>Shop Our <span>Best Sellers</span></h2>
+      <p>Pure lemon goodness in every sip. Choose your vibe and refresh.</p>
+    </div>
+
+    <div class="productGrid">
+      <article class="productCard">
+        <img src="./images/lemon1.jpg" alt="Classic Lemon Drink"/>
+        <div class="productInfo">
+          <h3>Classic Lemon</h3>
+          <p>Bright, crisp, and timeless. Your daily refresh.</p>
+          <div class="priceRow">
+            <span class="price">Rs 180</span>
+            <button class="btnPrimary addToCart" data-name="Classic Lemon" data-price="180">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="productCard">
+        <img src="./images/lemon2.jpg" alt="Mint Lemon Drink"/>
+        <div class="productInfo">
+          <h3>Mint Lemon</h3>
+          <p>Cooling mint meets citrus zest for a fresh kick.</p>
+          <div class="priceRow">
+            <span class="price">Rs 200</span>
+            <button class="btnPrimary addToCart" data-name="Mint Lemon" data-price="200">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="productCard">
+        <img src="./images/lemon3.jpg" alt="Ginger Lemon Drink"/>
+        <div class="productInfo">
+          <h3>Ginger Lemon</h3>
+          <p>Spicy warmth balanced with bright lemon notes.</p>
+          <div class="priceRow">
+            <span class="price">Rs 220</span>
+            <button class="btnPrimary addToCart" data-name="Ginger Lemon" data-price="220">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Cart summary -->
+    <div class="cartBar" id="cartBar" aria-live="polite">
+      <div class="cartContent">
+        <span class="cartItems" id="cartItems">0 items</span>
+        <span class="cartTotal" id="cartTotal">Total: Rs 0</span>
+        <a href="#contact" class="btnSecondary">Checkout</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="chooseUs" class="chooseUsSection">
+    <h2>Why Choose <span>Lemon’s?</span></h2>
+    <div class="chooseGrid">
+      <div class="chooseBox">
+        <span class="chooseIcon">🍋</span>
+        <h3>100% Natural</h3>
+        <p>No artificial flavors — just pure lemon extracts and clean ingredients.</p>
+      </div>
+      <div class="chooseBox">
+        <span class="chooseIcon">🌍</span>
+        <h3>Eco Packaging</h3>
+        <p>Recyclable bottles and minimal waste because the planet matters.</p>
+      </div>
+      <div class="chooseBox">
+        <span class="chooseIcon">⭐</span>
+        <h3>Premium Taste</h3>
+        <p>Crafted for that vibrant, memorable punch in every sip.</p>
+      </div>
+      <div class="chooseBox">
+        <span class="chooseIcon">🚚</span>
+        <h3>Fast Delivery</h3>
+        <p>Karachi-wide quick delivery with chilled freshness to your door.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="testimonialsSection">
+    <div class="sectionHeader">
+      <h2>What Our <span>Customers Say</span></h2>
+      <p>Real voices. Real refreshment.</p>
+    </div>
+    <div class="testimonialGrid">
+      <article class="testimonialCard">
+        <p>“Best lemon drink in the city. Pure, crisp, and energizing!”</p>
+        <h4>— Aisha, Bahadurabad</h4>
+      </article>
+      <article class="testimonialCard">
+        <p>“Mint Lemon is my go-to. Perfect after a long day.”</p>
+        <h4>— Usman, Gulshan</h4>
+      </article>
+      <article class="testimonialCard">
+        <p>“Delivery was fast and bottles arrived perfectly chilled.”</p>
+        <h4>— Farhan, PECHS</h4>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faqSection">
+    <div class="sectionHeader">
+      <h2>Frequently <span>Asked Questions</span></h2>
+    </div>
+    <div class="faqList">
+      <details>
+        <summary>Are your drinks sugar-free?</summary>
+        <p>We offer both classic and low-sugar variants. Check product labels in the Shop section.</p>
+      </details>
+      <details>
+        <summary>Which areas do you deliver?</summary>
+        <p>Karachi-wide delivery, including Bahadurabad, Gulshan, PECHS, and more.</p>
+      </details>
+      <details>
+        <summary>What’s your return policy?</summary>
+        <p>If a bottle is damaged on arrival, we replace it free of charge. Contact support within 24 hours.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="emergencyBanner">
+    <h2>Want That Refreshing Boost?</h2>
+    <p>Order Lemon’s Drink online — chilled freshness delivered to your door.</p>
+    <a href="#shop" class="emergencyBtn">🛍️ Order Now</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contactSection">
+    <div class="sectionHeader">
+      <h2>Contact <span>Us</span></h2>
+      <p>Place orders, ask questions, or say hello. We’re here.</p>
+    </div>
+    <div class="contactGrid">
+      <form class="contactForm" id="contactForm" novalidate>
+        <div class="formRow">
+          <div class="formField">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required/>
+          </div>
+          <div class="formField">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="+92XXXXXXXXXX" required/>
+          </div>
+        </div>
+        <div class="formRow">
+          <div class="formField">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com"/>
+          </div>
+          <div class="formField">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Order / Inquiry"/>
+          </div>
+        </div>
+        <div class="formField">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you need..." required></textarea>
+        </div>
+        <button type="submit" class="btnPrimary">Send Message</button>
+        <p class="formNote" id="formNote" aria-live="polite"></p>
+      </form>
+
+      <div class="contactInfo">
+        <ul>
+          <li><strong>Phone:</strong> <a href="tel:+923031234568">+92 303 1234568</a></li>
+          <li><strong>Email:</strong> <a href="mailto:Medicare@gmail.com">Medicare@gmail.com</a></li>
+          <li><strong>Address:</strong> National Stadium Road, Bahadurabad, Karachi, Sindh, Pakistan</li>
+        </ul>
+        <div class="mapEmbed">
+          <!-- Optional: Replace with live map embed -->
+          <img src="/images/lemon-banner.jpg" alt="Map placeholder" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="sec">
+        <h2>RMC</h2>
+        <p>Refresh yourself with our rich, zesty flavors made from real lemons — energizing every moment with purity and power.</p>
+        <div class="social-icons">
+          <a class="social" href="#" aria-label="Facebook">f</a>
+          <a class="social" href="#" aria-label="Instagram">ig</a>
+          <a class="social" href="#" aria-label="Twitter">x</a>
+        </div>
+      </div>
+      <div class="sec">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#home" class="link">Home</a></li>
+          <li><a href="#shop" class="link">Shop</a></li>
+          <li><a href="#chooseUs" class="link">Why Choose Us</a></li>
+          <li><a href="#contact" class="link">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="sec">
+        <h2>Contact Info</h2>
+        <ul>
+          <li><a href="tel:+923031234568" class="link">+92 303 1234568</a></li>
+          <li><a href="mailto:Medicare@gmail.com" class="link">Medicare@gmail.com</a></li>
+          <li><a href="#contact" class="link">National Stadium Road, Bahadurabad, Karachi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© <span id="current-year"></span> RMC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="main.js"></script>
+</body>
+</html>
